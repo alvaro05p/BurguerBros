@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <title>Burger Bros - Sitio Web de Comida</title>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="Plantilla Web Gratuita" name="keywords">
+        <meta content="Plantilla Web Gratuita" name="description">
+
+        <!-- Favicon -->
+        <link href="img/favicon.ico" rel="icon">
+
+        <!-- Google Font -->
+        <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400|Nunito:600,700" rel="stylesheet"> 
+        
+        <!-- CSS Libraries -->
+        <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" rel="stylesheet">
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+        <link href="lib/animate/animate.min.css" rel="stylesheet">
+        <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+        <link href="lib/flaticon/font/flaticon.css" rel="stylesheet">
+        <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+        <!-- Template Stylesheet -->
+        <link href="css/style.css" rel="stylesheet">
+    </head>
+
+    <body>
+        <!-- Barra de Navegación Inicio -->
+        <div class="navbar navbar-expand-lg bg-light navbar-light">
+            <div class="container-fluid">
+                <a href="index.html" class="navbar-brand">Burger <span>Bros</span></a>
+                <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
+                    <div class="navbar-nav ml-auto">
+                        <a href="index.html" class="nav-item nav-link active">Inicio</a>
+                        <a href="menu.html" class="nav-item nav-link">Menú</a>
+                        <a href="booking.html" class="nav-item nav-link">Reservas</a>
+                        <a href="contact.html" class="nav-item nav-link">Contacto</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Barra de Navegación Fin -->
+
+
+        <!-- Carrusel Inicio -->
+        <div class="carousel">
+            <div class="container-fluid">
+                <div class="owl-carousel">
+                    <div class="carousel-item">
+                        <div class="carousel-img">
+                            <img src="img/carousel-1.jpg" alt="Imagen">
+                        </div>
+                        <div class="carousel-text">
+                            <h1>Ingredientes de <span>Máxima</span> Calidad</h1>
+                            <p>
+                                Seleccionamos cada ingrediente con cuidado para ofrecerte la mejor experiencia gastronómica. Sabores auténticos que te conquistarán desde el primer bocado.
+                            </p>
+                            <div class="carousel-btn">
+                                <a class="btn custom-btn" href="">Ver Menú</a>
+                                <a class="btn custom-btn" href="/food-website-template/booking.html">Reservar Mesa</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="carousel-img">
+                            <img src="img/carousel-2.jpg" alt="Imagen">
+                        </div>
+                        <div class="carousel-text">
+                            <h1>Los Mejores <span>Chefs</span> del Mundo</h1>
+                            <p>
+                                Nuestro equipo de chefs expertos combina técnicas tradicionales con innovación culinaria para crear platos únicos e inolvidables.
+                            </p>
+                            <div class="carousel-btn">
+                                <a class="btn custom-btn" href="">Ver Menú</a>
+                                <a class="btn custom-btn" href="">Reservar Mesa</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="carousel-img">
+                            <img src="img/carousel-3.jpg" alt="Imagen">
+                        </div>
+                        <div class="carousel-text">
+                            <h1>Entrega a <span>Domicilio</span> Ultrarrápida</h1>
+                            <p>
+                                Tu pedido llega a tu puerta en tiempo récord, siempre caliente y en perfectas condiciones. Porque el tiempo también importa.
+                            </p>
+                            <div class="carousel-btn">
+                                <a class="btn custom-btn" href="">Ver Menú</a>
+                                <a class="btn custom-btn" href="">Reservar Mesa</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Carrusel Fin -->
+        
+        
+        <!-- Reservas Inicio -->
+        <div class="booking">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-7">
+                        <div class="booking-content">
+                            <div class="section-header">
+                                <p>Reserva una Mesa</p>
+                                <h2>Reserva Tu Mesa para Cenas Privadas y Horas Punta</h2>
+                            </div>
+                            <div class="about-text">
+                                <p>
+                                    Disfruta de una velada especial en un ambiente cálido y acogedor. Ya sea una cena romántica, una celebración familiar o un evento con amigos, tenemos el espacio perfecto para ti.
+                                </p>
+                                <p>
+                                    Reserva con antelación y asegura tu lugar. Nuestro equipo se encargará de que cada detalle sea perfecto para que puedas disfrutar de una experiencia gastronómica única e inigualable. Te esperamos con los brazos abiertos.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="booking-form">
+                            <form>
+                                <div class="control-group">
+                                    <div class="input-group">
+                                        <input type="text" class="form-control" placeholder="Nombre" required="required" />
+                                        <div class="input-group-append">
+                                            <div class="input-group-text"><i class="far fa-user"></i></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="control-group">
+                                    <div class="input-group">
+                                        <input type="email" class="form-control" placeholder="Correo electrónico" required="required" />
+                                        <div class="input-group-append">
+                                            <div class="input-group-text"><i class="far fa-envelope"></i></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="control-group">
+                                    <div class="input-group">
+                                        <input type="text" class="form-control" placeholder="Teléfono móvil" required="required" />
+                                        <div class="input-group-append">
+                                            <div class="input-group-text"><i class="fa fa-mobile-alt"></i></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="control-group">
+                                    <div class="input-group date" id="date" data-target-input="nearest">
+                                        <input type="text" class="form-control datetimepicker-input" placeholder="Fecha" data-target="#date" data-toggle="datetimepicker"/>
+                                        <div class="input-group-append" data-target="#date" data-toggle="datetimepicker">
+                                            <div class="input-group-text"><i class="far fa-calendar-alt"></i></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="control-group">
+                                    <div class="input-group time" id="time" data-target-input="nearest">
+                                        <input type="text" class="form-control datetimepicker-input" placeholder="Hora" data-target="#time" data-toggle="datetimepicker"/>
+                                        <div class="input-group-append" data-target="#time" data-toggle="datetimepicker">
+                                            <div class="input-group-text"><i class="far fa-clock"></i></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="control-group">
+                                    <div class="input-group">
+                                        <select class="custom-select form-control">
+                                            <option selected>Comensales</option>
+                                            <option value="1">1 Comensal</option>
+                                            <option value="2">2 Comensales</option>
+                                            <option value="3">3 Comensales</option>
+                                            <option value="4">4 Comensales</option>
+                                            <option value="5">5 Comensales</option>
+                                            <option value="6">6 Comensales</option>
+                                            <option value="7">7 Comensales</option>
+                                            <option value="8">8 Comensales</option>
+                                            <option value="9">9 Comensales</option>
+                                            <option value="10">10 Comensales</option>
+                                        </select>
+                                        <div class="input-group-append">
+                                            <div class="input-group-text"><i class="fa fa-chevron-down"></i></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <button class="btn custom-btn" type="submit">Reservar Ahora</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Reservas Fin -->
+        
+        <!-- Características Inicio -->
+        <div class="feature">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-5">
+                        <div class="section-header">
+                            <p>¿Por Qué Elegirnos?</p>
+                            <h2>Nuestras Características Principales</h2>
+                        </div>
+                        <div class="feature-text">
+                            <div class="feature-img">
+                                <div class="row">
+                                    <div class="col-6">
+                                        <img src="img/feature-1.jpg" alt="Imagen">
+                                    </div>
+                                    <div class="col-6">
+                                        <img src="img/feature-2.jpg" alt="Imagen">
+                                    </div>
+                                    <div class="col-6">
+                                        <img src="img/feature-3.jpg" alt="Imagen">
+                                    </div>
+                                    <div class="col-6">
+                                        <img src="img/feature-4.jpg" alt="Imagen">
+                                    </div>
+                                </div>
+                            </div>
+                            <p>
+                                Nos diferenciamos por nuestra dedicación a la excelencia. Cada hamburguesa, cada snack y cada bebida es elaborada con esmero para garantizar que supere tus expectativas siempre.
+                            </p>
+                            <a class="btn custom-btn" href="">Reservar una Mesa</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="row">
+                            <div class="col-sm-6">
+                                <div class="feature-item">
+                                    <i class="flaticon-cooking"></i>
+                                    <h3>Chefs expertos</h3>
+                                    <p>
+                                        Nuestros chefs han sido formados en las mejores escuelas culinarias y aportan su talento en cada plato que preparan.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="feature-item">
+                                    <i class="flaticon-vegetable"></i>
+                                    <h3>Ingredientes naturales</h3>
+                                    <p>
+                                        Trabajamos con proveedores locales para garantizar ingredientes 100% naturales y frescos en cada preparación.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-sm-6">
+                                <div class="feature-item">
+                                    <i class="flaticon-medal"></i>
+                                    <h3>Productos de máxima calidad</h3>
+                                    <p>
+                                        Solo utilizamos los mejores productos del mercado. La calidad es nuestra bandera y jamás hacemos concesiones al respecto.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="feature-item">
+                                    <i class="flaticon-meat"></i>
+                                    <h3>Verduras frescas y carne selecta</h3>
+                                    <p>
+                                        Seleccionamos a diario las mejores verduras y carnes para asegurar la frescura y el sabor en cada plato.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-sm-6">
+                                <div class="feature-item">
+                                    <i class="flaticon-courier"></i>
+                                    <h3>Entrega a domicilio express</h3>
+                                    <p>
+                                        Tu pedido llega en tiempo récord directamente a tu puerta, caliente y listo para disfrutar sin esperas.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="feature-item">
+                                    <i class="flaticon-fruits-and-vegetables"></i>
+                                    <h3>Carne molida y bajo en grasa</h3>
+                                    <p>
+                                        Ofrecemos opciones saludables elaboradas con carne magra y vegetales frescos para cuidar tu bienestar.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Características Fin -->
+        
+        
+        <!-- Comida Inicio -->
+        <div class="food">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-4">
+                        <div class="food-item">
+                            <i class="flaticon-burger"></i>
+                            <h2>Hamburguesas</h2>
+                            <p>
+                                Desde la clásica con queso hasta nuestra exclusiva con ingredientes gourmet. Encuentra la hamburguesa perfecta para tu paladar.
+                            </p>
+                            <a href="">Ver Menú</a>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="food-item">
+                            <i class="flaticon-snack"></i>
+                            <h2>Aperitivos</h2>
+                            <p>
+                                Snacks irresistibles para picar entre horas o compartir en buena compañía. La elección perfecta para abrir el apetito.
+                            </p>
+                            <a href="">Ver Menú</a>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="food-item">
+                            <i class="flaticon-cocktail"></i>
+                            <h2>Bebidas</h2>
+                            <p>
+                                Refrescos, zumos naturales, batidos y mucho más. Tenemos la bebida ideal para acompañar tu comida favorita.
+                            </p>
+                            <a href="">Ver Menú</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Comida Fin -->
+        
+        
+        <!-- Menú Inicio -->
+        <div class="menu">
+            <div class="container">
+                <div class="section-header text-center">
+                    <p>Nuestra Carta</p>
+                    <h2>Deliciosa Carta de Comidas</h2>
+                </div>
+                <div class="menu-tab">
+                    <ul class="nav nav-pills justify-content-center">
+                        <li class="nav-item">
+                            <a class="nav-link active" data-toggle="pill" href="#burgers">Hamburguesas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" data-toggle="pill" href="#snacks">Aperitivos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" data-toggle="pill" href="#beverages">Bebidas</a>
+                        </li>
+                    </ul>
+                    <div class="tab-content">
+                        <div id="burgers" class="container tab-pane active">
+                            <div class="row">
+                                <div class="col-lg-7 col-md-12">
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/menu-burger.jpg" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Mini hamburguesa con queso</span> <strong>9,00 €</strong></h3>
+                                            <p>Tierna carne con queso fundido y pan artesanal tostado</p>
+                                        </div>
+                                    </div>
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/megaburguer.png" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Megaburguer</span> <strong>11,00 €</strong></h3>
+                                            <p>Doble ración de carne jugosa con todos los acompañamientos</p>
+                                        </div>
+                                    </div>
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/cangreburguer.png" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Cangreburguer</span> <strong>13,00 €</strong></h3>
+                                            <p>La combinación perfecta de sabores en cada bocado</p>
+                                        </div>
+                                    </div>
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/shushi.png" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Shushi español</span> <strong>18,00 €</strong></h3>
+                                            <p>Lubina rebozada con soja y salmón</p>
+                                        </div>
+                                    </div>
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/pizza-steak.png" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Le pizza noire</span> <strong>22,00 €</strong></h3>
+                                            <p>Crujiente por fuera, jugoso por dentro, irresistible siempre</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-5 d-none d-lg-block">
+                                    <img src="img/cangreburguer.png" alt="Imagen">
+                                </div>
+                            </div>
+                        </div>
+                        <div id="snacks" class="container tab-pane fade">
+                            <div class="row">
+                                <div class="col-lg-7 col-md-12">
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/menu-snack.jpg" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Nuggets naturales</span> <strong>15,00 €</strong></h3>
+                                            <p>Crujientes por fuera con un toque de picante irresistible</p>
+                                        </div>
+                                    </div>
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/nachos-chily.png" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Nachos épicos</span> <strong>15,00 €</strong></h3>
+                                            <p>Nachos con chilly, queso y pico de gallo</p>
+                                        </div>
+                                    </div>
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/bravas.png" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Bravas</span> <strong>5,00 €</strong></h3>
+                                            <p>Tiradas de precio, simplemente unas bravas</p>
+                                        </div>
+                                    </div>
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/patatas4quesos.png" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Patatas 4 quesos</span> <strong>20,00 €</strong></h3>
+                                            <p>El roquefort le da el toque, ya verás</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-5 d-none d-lg-block">
+                                    <img src="img/nachos-chily.png" alt="Imagen">
+                                </div>
+                            </div>
+                        </div>
+                        <div id="beverages" class="container tab-pane fade">
+                            <div class="row">
+                                <div class="col-lg-7 col-md-12">
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/menu-beverage.jpg" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Café de filtro individual</span> <strong>7,00 €</strong></h3>
+                                            <p>Preparado al momento para una taza perfecta y aromática</p>
+                                        </div>
+                                    </div>
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/dibujo.png" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Café americano</span> <strong>9,00 €</strong></h3>
+                                            <p>Espresso suavizado con agua caliente, intenso y reconfortante</p>
+                                        </div>
+                                    </div>
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/menu-beverage.jpg" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Macchiato de caramelo</span> <strong>15,00 €</strong></h3>
+                                            <p>Espresso con leche vaporizada y sirope de caramelo artesanal</p>
+                                        </div>
+                                    </div>
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/estrellas.png" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Café negro clásico</span> <strong>8,00 €</strong></h3>
+                                            <p>El café de siempre, puro y sin complicaciones, el favorito</p>
+                                        </div>
+                                    </div>
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/menu-beverage.jpg" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Café negro especial</span> <strong>12,00 €</strong></h3>
+                                            <p>Blend exclusivo de origen único con notas afrutadas y tostadas</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-5 d-none d-lg-block">
+                                    <img src="img/estrellas.png" alt="Imagen">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Menú Fin -->
+    
+        
+     
+        <!-- Contacto Inicio -->
+        <div class="contact">
+            <div class="container">
+                <div class="section-header text-center">
+                    <p>Contáctanos</p>
+                    <h2>Escríbenos Para Cualquier Consulta</h2>
+                </div>
+                <div class="row align-items-center contact-information">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="contact-info">
+                            <div class="contact-icon">
+                                <i class="fa fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Dirección</h3>
+                                <p>Calle Mayor 123, Madrid, España</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="contact-info">
+                            <div class="contact-icon">
+                                <i class="fa fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Llámanos</h3>
+                                <p>+34 912 345 678</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="contact-info">
+                            <div class="contact-icon">
+                                <i class="fa fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Escríbenos</h3>
+                                <p>info@ejemplo.es</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="contact-info">
+                            <div class="contact-icon">
+                                <i class="fa fa-share"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Síguenos</h3>
+                                <div class="contact-social">
+                                    <a href=""><i class="fab fa-twitter"></i></a>
+                                    <a href=""><i class="fab fa-facebook-f"></i></a>
+                                    <a href=""><i class="fab fa-youtube"></i></a>
+                                    <a href=""><i class="fab fa-instagram"></i></a>
+                                    <a href=""><i class="fab fa-linkedin-in"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row contact-form">
+                    <div class="col-md-6">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3001156.4288297426!2d-78.01371936852176!3d42.72876761954724!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4ccc4bf0f123a5a9%3A0xddcfc6c1de189567!2sNew%20York%2C%20USA!5e0!3m2!1sen!2sbd!4v1600663868074!5m2!1sen!2sbd" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+                    </div>
+                    <div class="col-md-6">
+                        <div id="success"></div>
+                        <form name="sentMessage" id="contactForm" novalidate="novalidate">
+                            <div class="control-group">
+                                <input type="text" class="form-control" id="name" placeholder="Tu nombre" required="required" data-validation-required-message="Por favor, introduce tu nombre" />
+                                <p class="help-block text-danger"></p>
+                            </div>
+                            <div class="control-group">
+                                <input type="email" class="form-control" id="email" placeholder="Tu correo electrónico" required="required" data-validation-required-message="Por favor, introduce tu correo electrónico" />
+                                <p class="help-block text-danger"></p>
+                            </div>
+                            <div class="control-group">
+                                <input type="text" class="form-control" id="subject" placeholder="Asunto" required="required" data-validation-required-message="Por favor, introduce un asunto" />
+                                <p class="help-block text-danger"></p>
+                            </div>
+                            <div class="control-group">
+                                <textarea class="form-control" id="message" placeholder="Mensaje" required="required" data-validation-required-message="Por favor, introduce tu mensaje"></textarea>
+                                <p class="help-block text-danger"></p>
+                            </div>
+                            <div>
+                                <button class="btn custom-btn" type="submit" id="sendMessageButton">Enviar Mensaje</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Contacto Fin -->
+
+
+        <!-- Pie de Página Inicio -->
+        <div class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-7">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="footer-contact">
+                                    <h2>Nuestra Dirección</h2>
+                                    <p><i class="fa fa-map-marker-alt"></i>Calle Mayor 123, Madrid, España</p>
+                                    <p><i class="fa fa-phone-alt"></i>+34 912 345 678</p>
+                                    <p><i class="fa fa-envelope"></i>info@ejemplo.es</p>
+                                    <div class="footer-social">
+                                        <a href=""><i class="fab fa-twitter"></i></a>
+                                        <a href=""><i class="fab fa-facebook-f"></i></a>
+                                        <a href=""><i class="fab fa-youtube"></i></a>
+                                        <a href=""><i class="fab fa-instagram"></i></a>
+                                        <a href=""><i class="fab fa-linkedin-in"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="footer-link">
+                                    <h2>Enlaces Rápidos</h2>
+                                    <a href="">Términos de uso</a>
+                                    <a href="">Política de privacidad</a>
+                                    <a href="">Cookies</a>
+                                    <a href="">Ayuda</a>
+                                    <a href="">Preguntas frecuentes</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="footer-newsletter">
+                            <h2>Boletín de Noticias</h2>
+                            <p>
+                                Suscríbete a nuestro boletín y recibe las últimas novedades, ofertas exclusivas y recetas especiales directamente en tu correo electrónico.
+                            </p>
+                            <div class="form">
+                                <input class="form-control" placeholder="Tu correo electrónico">
+                                <button class="btn custom-btn">Suscribirse</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <div class="container">
+                    <p>Copyright &copy; <a href="#">Nombre de Tu Sitio</a>, Todos los derechos reservados.</p>
+                    <p>Diseñado por <a href="https://htmlcodex.com">HTML Codex</a></p>
+                </div>
+            </div>
+        </div>
+        <!-- Pie de Página Fin -->
+
+        <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
+
+        <!-- Bibliotecas JavaScript -->
+        <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+        <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+        <script src="lib/easing/easing.min.js"></script>
+        <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+        <script src="lib/tempusdominus/js/moment.min.js"></script>
+        <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+        <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+        
+        <!-- Archivo JavaScript de Contacto -->
+        <script src="mail/jqBootstrapValidation.min.js"></script>
+        <script src="mail/contact.js"></script>
+
+        <!-- JavaScript de la Plantilla -->
+        <script src="js/main.js"></script>
+    </body>
+</html>

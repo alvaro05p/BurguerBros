@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <title>Burger Bros - Reservas</title>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="Plantilla Web Gratuita" name="keywords">
+        <meta content="Plantilla Web Gratuita" name="description">
+
+        <!-- Favicon -->
+        <link href="img/favicon.ico" rel="icon">
+
+        <!-- Google Font -->
+        <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400|Nunito:600,700" rel="stylesheet"> 
+        
+        <!-- CSS Libraries -->
+        <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" rel="stylesheet">
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+        <link href="lib/animate/animate.min.css" rel="stylesheet">
+        <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+        <link href="lib/flaticon/font/flaticon.css" rel="stylesheet">
+        <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+        <!-- Template Stylesheet -->
+        <link href="css/style.css" rel="stylesheet">
+    </head>
+
+    <body>
+        <!-- Barra de Navegación Inicio -->
+        <div class="navbar navbar-expand-lg bg-light navbar-light">
+            <div class="container-fluid">
+                <a href="index.html" class="navbar-brand">Burger <span>Bros</span></a>
+                <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
+                    <div class="navbar-nav ml-auto">
+                        <a href="index.html" class="nav-item nav-link">Inicio</a>
+                        <a href="menu.html" class="nav-item nav-link">Menú</a>
+                        <a href="booking.html" class="nav-item nav-link active">Reservas</a>
+                        <a href="contact.html" class="nav-item nav-link">Contacto</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Barra de Navegación Fin -->
+        
+        
+        <!-- Encabezado de Página Inicio -->
+        <div class="page-header mb-0">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <h2>Reservar una Mesa</h2>
+                    </div>
+                    <div class="col-12">
+                        <a href="">Inicio</a>
+                        <a href="">Reservas</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Encabezado de Página Fin -->
+        
+
+        <!-- Reservas Inicio -->
+        <div class="booking">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-7">
+                        <div class="booking-content">
+                            <div class="section-header">
+                                <p>Reserva una Mesa</p>
+                                <h2>Reserva Tu Mesa para Cenas Privadas y Horas Punta</h2>
+                            </div>
+                            <div class="about-text">
+                                <p>
+                                    Disfruta de una velada especial en un ambiente cálido y acogedor. Ya sea una cena romántica, una celebración familiar o un evento con amigos, tenemos el espacio perfecto para ti.
+                                </p>
+                                <p>
+                                    Reserva con antelación y asegura tu lugar. Nuestro equipo se encargará de que cada detalle sea perfecto para que puedas disfrutar de una experiencia gastronómica única e inigualable. Te esperamos con los brazos abiertos.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="booking-form">
+                            <form>
+                                <div class="control-group">
+                                    <div class="input-group">
+                                        <input type="text" class="form-control" placeholder="Nombre" required="required" />
+                                        <div class="input-group-append">
+                                            <div class="input-group-text"><i class="far fa-user"></i></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="control-group">
+                                    <div class="input-group">
+                                        <input type="email" class="form-control" placeholder="Correo electrónico" required="required" />
+                                        <div class="input-group-append">
+                                            <div class="input-group-text"><i class="far fa-envelope"></i></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="control-group">
+                                    <div class="input-group">
+                                        <input type="text" class="form-control" placeholder="Teléfono móvil" required="required" />
+                                        <div class="input-group-append">
+                                            <div class="input-group-text"><i class="fa fa-mobile-alt"></i></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="control-group">
+                                    <div class="input-group date" id="date" data-target-input="nearest">
+                                        <input type="text" class="form-control datetimepicker-input" placeholder="Fecha" data-target="#date" data-toggle="datetimepicker"/>
+                                        <div class="input-group-append" data-target="#date" data-toggle="datetimepicker">
+                                            <div class="input-group-text"><i class="far fa-calendar-alt"></i></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="control-group">
+                                    <div class="input-group time" id="time" data-target-input="nearest">
+                                        <input type="text" class="form-control datetimepicker-input" placeholder="Hora" data-target="#time" data-toggle="datetimepicker"/>
+                                        <div class="input-group-append" data-target="#time" data-toggle="datetimepicker">
+                                            <div class="input-group-text"><i class="far fa-clock"></i></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="control-group">
+                                    <div class="input-group">
+                                        <select class="custom-select form-control">
+                                            <option selected>Comensales</option>
+                                            <option value="1">1 Comensal</option>
+                                            <option value="2">2 Comensales</option>
+                                            <option value="3">3 Comensales</option>
+                                            <option value="4">4 Comensales</option>
+                                            <option value="5">5 Comensales</option>
+                                            <option value="6">6 Comensales</option>
+                                            <option value="7">7 Comensales</option>
+                                            <option value="8">8 Comensales</option>
+                                            <option value="9">9 Comensales</option>
+                                            <option value="10">10 Comensales</option>
+                                        </select>
+                                        <div class="input-group-append">
+                                            <div class="input-group-text"><i class="fa fa-chevron-down"></i></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <button class="btn custom-btn" type="submit">Reservar Ahora</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Reservas Fin -->
+        
+        
+        <!-- Menú Inicio -->
+        <div class="menu">
+            <div class="container">
+                <div class="section-header text-center">
+                    <p>Nuestra Carta</p>
+                    <h2>Deliciosa Carta de Comidas</h2>
+                </div>
+                <div class="menu-tab">
+                    <ul class="nav nav-pills justify-content-center">
+                        <li class="nav-item">
+                            <a class="nav-link active" data-toggle="pill" href="#burgers">Hamburguesas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" data-toggle="pill" href="#snacks">Aperitivos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" data-toggle="pill" href="#beverages">Bebidas</a>
+                        </li>
+                    </ul>
+                    <div class="tab-content">
+                        <div id="burgers" class="container tab-pane active">
+                            <div class="row">
+                                <div class="col-lg-7 col-md-12">
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/menu-burger.jpg" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Mini hamburguesa con queso</span> <strong>9,00 €</strong></h3>
+                                            <p>Tierna carne con queso fundido y pan artesanal tostado</p>
+                                        </div>
+                                    </div>
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/menu-burger.jpg" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Hamburguesa doble</span> <strong>11,00 €</strong></h3>
+                                            <p>Doble ración de carne jugosa con todos los acompañamientos</p>
+                                        </div>
+                                    </div>
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/menu-burger.jpg" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Bacon, huevo y queso</span> <strong>13,00 €</strong></h3>
+                                            <p>La combinación perfecta de sabores en cada bocado</p>
+                                        </div>
+                                    </div>
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/menu-burger.jpg" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Hamburguesa de cerdo desmechado</span> <strong>18,00 €</strong></h3>
+                                            <p>Cerdo cocinado a fuego lento con salsa barbacoa casera</p>
+                                        </div>
+                                    </div>
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/menu-burger.jpg" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Hamburguesa de pollo frito</span> <strong>22,00 €</strong></h3>
+                                            <p>Crujiente por fuera, jugoso por dentro, irresistible siempre</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-5 d-none d-lg-block">
+                                    <img src="img/menu-burger-img.jpg" alt="Imagen">
+                                </div>
+                            </div>
+                        </div>
+                        <div id="snacks" class="container tab-pane fade">
+                            <div class="row">
+                                <div class="col-lg-7 col-md-12">
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/menu-snack.jpg" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Croquetas de maíz picantes</span> <strong>15,00 €</strong></h3>
+                                            <p>Crujientes por fuera con un toque de picante irresistible</p>
+                                        </div>
+                                    </div>
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/menu-snack.jpg" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Tostada de pan con garbanzos</span> <strong>35,00 €</strong></h3>
+                                            <p>Pan tostado con hummus casero y especias aromáticas</p>
+                                        </div>
+                                    </div>
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/menu-snack.jpg" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Aperitivo saludable de soja</span> <strong>20,00 €</strong></h3>
+                                            <p>Proteína vegetal en su mejor versión, crujiente y nutritiva</p>
+                                        </div>
+                                    </div>
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/menu-snack.jpg" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Trozos de soja al tandoori</span> <strong>30,00 €</strong></h3>
+                                            <p>Marinados en especias tandoori y asados a la perfección</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-5 d-none d-lg-block">
+                                    <img src="img/menu-snack-img.jpg" alt="Imagen">
+                                </div>
+                            </div>
+                        </div>
+                        <div id="beverages" class="container tab-pane fade">
+                            <div class="row">
+                                <div class="col-lg-7 col-md-12">
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/menu-beverage.jpg" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Café de filtro individual</span> <strong>7,00 €</strong></h3>
+                                            <p>Preparado al momento para una taza perfecta y aromática</p>
+                                        </div>
+                                    </div>
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/menu-beverage.jpg" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Café americano</span> <strong>9,00 €</strong></h3>
+                                            <p>Espresso suavizado con agua caliente, intenso y reconfortante</p>
+                                        </div>
+                                    </div>
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/menu-beverage.jpg" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Macchiato de caramelo</span> <strong>15,00 €</strong></h3>
+                                            <p>Espresso con leche vaporizada y sirope de caramelo artesanal</p>
+                                        </div>
+                                    </div>
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/menu-beverage.jpg" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Café negro clásico</span> <strong>8,00 €</strong></h3>
+                                            <p>El café de siempre, puro y sin complicaciones, el favorito</p>
+                                        </div>
+                                    </div>
+                                    <div class="menu-item">
+                                        <div class="menu-img">
+                                            <img src="img/menu-beverage.jpg" alt="Imagen">
+                                        </div>
+                                        <div class="menu-text">
+                                            <h3><span>Café negro especial</span> <strong>12,00 €</strong></h3>
+                                            <p>Blend exclusivo de origen único con notas afrutadas y tostadas</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-5 d-none d-lg-block">
+                                    <img src="img/menu-beverage-img.jpg" alt="Imagen">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Menú Fin -->
+
+
+        <!-- Pie de Página Inicio -->
+        <div class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-7">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="footer-contact">
+                                    <h2>Nuestra Dirección</h2>
+                                    <p><i class="fa fa-map-marker-alt"></i>Calle Mayor 123, Madrid, España</p>
+                                    <p><i class="fa fa-phone-alt"></i>+34 912 345 678</p>
+                                    <p><i class="fa fa-envelope"></i>info@ejemplo.es</p>
+                                    <div class="footer-social">
+                                        <a href=""><i class="fab fa-twitter"></i></a>
+                                        <a href=""><i class="fab fa-facebook-f"></i></a>
+                                        <a href=""><i class="fab fa-youtube"></i></a>
+                                        <a href=""><i class="fab fa-instagram"></i></a>
+                                        <a href=""><i class="fab fa-linkedin-in"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="footer-link">
+                                    <h2>Enlaces Rápidos</h2>
+                                    <a href="">Términos de uso</a>
+                                    <a href="">Política de privacidad</a>
+                                    <a href="">Cookies</a>
+                                    <a href="">Ayuda</a>
+                                    <a href="">Preguntas frecuentes</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="footer-newsletter">
+                            <h2>Boletín de Noticias</h2>
+                            <p>
+                                Suscríbete a nuestro boletín y recibe las últimas novedades, ofertas exclusivas y recetas especiales directamente en tu correo electrónico.
+                            </p>
+                            <div class="form">
+                                <input class="form-control" placeholder="Tu correo electrónico">
+                                <button class="btn custom-btn">Suscribirse</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <div class="container">
+                    <p>Copyright &copy; <a href="#">Nombre de Tu Sitio</a>, Todos los derechos reservados.</p>
+                    <p>Diseñado por <a href="https://htmlcodex.com">HTML Codex</a></p>
+                </div>
+            </div>
+        </div>
+        <!-- Pie de Página Fin -->
+
+        <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
+
+        <!-- Bibliotecas JavaScript -->
+        <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+        <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+        <script src="lib/easing/easing.min.js"></script>
+        <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+        <script src="lib/tempusdominus/js/moment.min.js"></script>
+        <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+        <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+        
+        <!-- Archivo JavaScript de Contacto -->
+        <script src="mail/jqBootstrapValidation.min.js"></script>
+        <script src="mail/contact.js"></script>
+
+        <!-- JavaScript de la Plantilla -->
+        <script src="js/main.js"></script>
+    </body>
+</html>
